@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Precious Karyl A. Casio | Aspiring Junior Software Developer</title>
+
+  <style>
+    /* ---------- Colors ---------- */
+    :root {
+      --bg: #1a1326;
+      --bg-soft: #211832;
+      --ink: #e8e2f2;
+      --muted: #a99fbe;
+      --accent: #b79cf0;
+      --accent-dark: #8f6fd6;
+      --card: #2a2040;
+      --line: #3d3057;
+    }
+
+    /* ---------- Base ---------- */
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 70px;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font: 17px/1.7 Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 500px at 80% -10%, #2f2150 0%, transparent 60%),
+        var(--bg);
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    p {
+      color: var(--ink);
+    }
+
+    section {
+      max-width: 980px;
+      margin: auto;
+      padding: 60px 6vw;
+    }
+
+    /* ---------- Navigation ---------- */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 12px 6vw;
+      background: rgba(26, 19, 38, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      font: 600 15px system-ui, -apple-system, sans-serif;
+    }
+
+    nav b {
+      margin-right: auto;
+      color: var(--accent);
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a:focus {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* ---------- Headings ---------- */
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.3rem, 7vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -0.5px;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 16px;
+      font-size: 1.7rem;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, var(--line), transparent);
+    }
+
+    .role {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font: 600 1.15rem system-ui, -apple-system, sans-serif;
+    }
+
+    /* ---------- Button ---------- */
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 12px 22px;
+      background: var(--accent-dark);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 6px 20px rgba(143, 111, 214, 0.25);
+      font: 600 15px system-ui, -apple-system, sans-serif;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn:hover {
+      background: #9d80e0;
+      transform: translateY(-1px);
+    }
+
+    /* ---------- Skills ---------- */
+    ul.chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 0;
+      list-style: none;
+    }
+
+    ul.chips li {
+      padding: 3px 13px;
+      color: var(--accent);
+      background: rgba(143, 111, 214, 0.1);
+      border: 1px solid var(--accent-dark);
+      border-radius: 99px;
+      font: 15px system-ui, -apple-system, sans-serif;
+    }
+
+    /* ---------- Projects ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    article {
+      padding: 22px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    article:hover {
+      border-color: var(--accent-dark);
+      transform: translateY(-2px);
+    }
+
+    article h3 {
+      margin: 0 0 6px;
+      color: var(--accent);
+    }
+
+    article span {
+      color: var(--muted);
+      font: 14px system-ui, -apple-system, sans-serif;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      background: var(--bg-soft);
+      border-top: 1px solid var(--line);
+      font: 14px system-ui, -apple-system, sans-serif;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <b>Precious Karyl A. Casio</b>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Home -->
+  <section id="home">
+    <h1>Precious Karyl A. Casio</h1>
+    <p class="role">Aspiring Junior Software Developer</p>
+    <p>Information Technology graduate who builds practical software in Java, C/C++, and the web.</p>
+    <a class="btn" href="Casio_PreciousKaryl_Resume.pdf" download>Download Resume</a>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I graduated with a Bachelor of Science in Information Technology from the University of Cebu
+      Lapu-Lapu and Mandaue. I pay attention to quality, think critically about problems, and manage
+      my time well. I am looking for a junior developer role where I can learn, contribute, and grow.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <p>
+      <b>Bachelor of Science in Information Technology</b><br>
+      University of Cebu Lapu-Lapu and Mandaue<br>
+      Graduated 2025
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <p><b>Technical</b></p>
+    <ul class="chips">
+      <li>Java</li>
+      <li>C/C++</li>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+    </ul>
+
+    <p><b>Professional</b></p>
+    <ul class="chips">
+      <li>Quality Assurance</li>
+      <li>Problem Solving</li>
+      <li>Critical Thinking</li>
+      <li>Written Communication</li>
+      <li>Time Management</li>
+      <li>Active Listening</li>
+    </ul>
+
+    <p><b>Languages</b></p>
+    <ul class="chips">
+      <li>Bisaya</li>
+      <li>Tagalog</li>
+      <li>English</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article>
+        <h3>Campus Canteen</h3>
+        <p>Developed a canteen application for advance food ordering and viewing available foods.</p>
+        <span>Software project</span>
+      </article>
+
+      <article>
+        <h3>ExTra</h3>
+        <p>Developed an expense tracker for managing income and expenses.</p>
+        <span>Software project</span>
+      </article>
+
+      <article>
+        <h3>School Equipment Borrowing System</h3>
+        <p>Developed a system for borrowing and searching school equipment and viewing borrower information.</p>
+        <span>Software project</span>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Email: <a href="mailto:casiopreciouskaryl@gmail.com">casiopreciouskaryl@gmail.com</a><br>
+      Phone: 09682650665<br>
+      Saac 1, Buaya, Lapu-Lapu City, Cebu
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>Precious Karyl A. Casio | Professional Portfolio</footer>
+
+</body>
+</html>
